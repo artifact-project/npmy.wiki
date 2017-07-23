@@ -6,7 +6,7 @@ It sounds simple ... only if you do not use Babel, Rollup, Webpack, etc. In othe
 
 As I said before, the main problem with local development is using [scripts/hooks](https://docs.npmjs.com/misc/scripts) (`prepublish`, `prepublishOnly`, etc.), which is why `npm link` is not suitable, because in fact, it is usual symlink and because we need to run `npm unlink` after the development is finished.
 
-*So I started to work on my own solution, which:*
+**So I started to work on my own solution, which:**
  - is easy to set up.
  - emulates the full cycle of publication.
  - creates a symlink to a pseudo-published version (hereinafter referred to as PPV).
