@@ -27,14 +27,14 @@ That's all, the configuration is finished!
 ### Running
 
 Open folder, that contains `.npmyrc`, and run `npmy`, which:
- # Reads `.npmyrc`.
- # Filters the list of dependencies into two lists for:
+ 1. Reads `.npmyrc`.
+ 2. Filters the list of dependencies into two lists for:
    - installation from NPM;
    - local installation.
- # Sets dependencies from NPM.
- # Performs pseudo-publishing of packages from `.npmyrc`.
- # Creates a symlink to PPV.
- # Starts tracking changes (watch).
+ 3. Sets dependencies from NPM.
+ 4. Performs pseudo-publishing of packages from `.npmyrc`.
+ 5. Creates a symlink to PPV.
+ 6. Starts tracking changes (watch).
 
 
 ### The pseudo publishing process
