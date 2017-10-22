@@ -1,8 +1,8 @@
 ![npmy](https://habrastorage.org/web/90b/1de/e11/90b1dee119184345bf280b43c8172568.png)
 
-I think many of you have already have some experience in local development of npm-packages. Usually, it does not cause any difficulties: we just need to create a folder, run `npm init`, write tests, then use `npm link` (or just symlink) and polish api until it is ready. 
+I think many of you have already had some experience in local development of npm-packages. Usually, it does not cause any difficulties: we just need to create a folder, run `npm init`, write tests, then use `npm link` (or just symlink) and polish api until it is ready. 
 
-It sounds simple ... only if you do not use Babel, Rollup, Webpack, etc. In other words, everything is fine, unless you need to build the project before publication and you have to change its source code. In addition, you can simultaneously develop a number of packages, which makes life much more difficult. To fix this problem I have created the small utility called `npmy`. Below is the short description of how to work with this utility and how to use it.
+It sounds simple ... only if you do not use Babel, Rollup, Webpack, etc. In other words, everything is fine, unless you need to build the project before publication and you have to change its source code. In addition, you can simultaneously develop a number of packages, which makes life much more difficult. To fix this problem I have created the small utility called [npmy](https://github.com/artifact-project/npmy). Below is the short description of how to work with this utility and how to use it.
 
 As I said before, the main problem with local development is using [scripts/hooks](https://docs.npmjs.com/misc/scripts) (`prepublish`, `prepublishOnly`, etc.), which is why `npm link` is not suitable, because in fact, it is usual symlink and because we need to run `npm unlink` after the development is finished.
 
@@ -54,7 +54,7 @@ My utility performs one more action before starting all hooks — it creates a c
 
 Voila, now we have the version of the package that you would get when installing from npm. Also, whenever the source code changes, the PPV will be updated automatically.
 
-Also `npmy` pays attention to bin section in `package.json` and create symlinks for scripts that are declared in that section correctly. 
+Also [npmy](https://github.com/artifact-project/npmy) pays attention to bin section in `package.json` and create symlinks for scripts that are declared in that section correctly. 
 
 
 ### Resume
