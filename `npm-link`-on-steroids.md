@@ -63,3 +63,5 @@ Also [npmy](https://github.com/artifact-project/npmy) pays attention to bin sect
  - Create `.npmyrc` in project 
  - Run `npmy`
 
+
+P.S. Russian version: https://habrahabr.ru/company/mailru/blog/333580/
